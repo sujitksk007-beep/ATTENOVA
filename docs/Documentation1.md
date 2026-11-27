@@ -1,4 +1,4 @@
-# Student Attention Monitoring System — Detailed Explanation (Part 1 of 3)
+# ATTENOVA — Student Attention Monitoring System (Part 1 of 3)
 
 ## Architecture Overview, Monorepo Structure & Backend (API + Database)
 
@@ -6,7 +6,7 @@
 
 ## 1. What Is This Project?
 
-This is **ClassPulse** — a **Student Attention Monitoring System** that uses the student's own webcam combined with **Google MediaPipe FaceMesh** (a computer-vision AI model) to detect whether students are paying attention during a live class. It runs **entirely in the browser** — no video is ever uploaded to any server. Only numerical attention metrics (scores, gaze percentages, emotion labels) are transmitted in real-time to the teacher's dashboard via **WebSockets (Socket.io)**.
+This is **ATTENOVA** — a **Student Attention Monitoring System** that uses the student's own webcam combined with **Google MediaPipe FaceMesh** (a computer-vision AI model) to detect whether students are paying attention during a live class. It runs **entirely in the browser** — no video is ever uploaded to any server. Only numerical attention metrics (scores, gaze percentages, emotion labels) are transmitted in real-time to the teacher's dashboard via **WebSockets (Socket.io)**.
 
 ### Core Design Philosophy
 
@@ -22,7 +22,7 @@ This is **ClassPulse** — a **Student Attention Monitoring System** that uses t
 ## 2. Monorepo Structure — Why This Layout?
 
 ```
-Student-Attention-Monitoring-System/
+ATTENOVA/
 ├── .env                          ← Environment variables (Supabase keys, port, CORS)
 ├── .gitignore                    ← Ignoring node_modules, .env, dist/, database files
 ├── package.json                  ← Root-level monorepo orchestration scripts
@@ -57,7 +57,7 @@ Student-Attention-Monitoring-System/
 
 ```json
 {
-  "name": "classpulse-monorepo",
+  "name": "attenova-monorepo",
   "version": "0.2.0",
   "private": true,
   "scripts": {
@@ -97,8 +97,8 @@ SUPABASE_ANON_KEY=eyJhbGci...
 SUPABASE_SERVICE_ROLE_KEY=eyJhbGci...
 SUPABASE_JWT_SECRET=53a0b0c3-...
 SUPABASE_PROJECT_ID=zmvuoivimocvijnmzmnh
-HUB_TITLE=ClassPulse Control Hub
-HUB_SUPPORT_EMAIL=ops@classpulse.local
+HUB_TITLE=ATTENOVA Control Hub
+HUB_SUPPORT_EMAIL=ops@attenova.local
 ```
 
 **Why each variable exists:**

@@ -39,7 +39,7 @@ export class SocketClient {
         this.socket.on('connect', () => {
             this.isConnected = true;
             this.reconnectAttempts = 0;
-            console.log('Connected to Attention Monitor Server:', this.socket.id);
+            console.log('Connected to ATTENOVA Server:', this.socket.id);
             
             // Re-join is handled by onConnectHook in monitor.html
             // No automatic re-join here to avoid double-join race conditions

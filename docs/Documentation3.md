@@ -1,4 +1,4 @@
-# Student Attention Monitoring System — Detailed Explanation (Part 3 of 3)
+# ATTENOVA — Student Attention Monitoring System (Part 3 of 3)
 
 ## Teacher Dashboard, Post-Session Analytics, Control Hub, Demo Mode & Styling
 
@@ -553,4 +553,4 @@ Student Browser                    Server                      Teacher Browser
 
 ---
 
-*This concludes the 3-part detailed explanation of the Student Attention Monitoring System.*
+*This concludes the 3-part detailed explanation of ATTENOVA (Student Attention Monitoring System).*

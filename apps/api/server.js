@@ -544,5 +544,5 @@ studentNsp.on('connection', (socket) => {
 });
 
 server.listen(PORT, () => {
-    console.log(`🚀 Attention Monitor backend listening on port ${PORT}`);
+    console.log(`🚀 ATTENOVA backend listening on port ${PORT}`);
 });

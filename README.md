@@ -1,5 +1,5 @@
 <p align="center">
-  <h1 align="center">ClassPulse — Student Attention Monitoring System</h1>
+  <h1 align="center">ATTENOVA — Student Attention Monitoring System</h1>
   <p align="center">
     <strong>Real-time AI-powered attention tracking for modern classrooms</strong>
   </p>
@@ -16,7 +16,7 @@
 
 ## About
 
-**ClassPulse** is a comprehensive student attention monitoring system that uses computer vision and AI to track student engagement in real-time during live classes. Teachers get a rich analytics dashboard while students simply join with a name and session code — their webcam feed is analyzed locally for attention score, emotion, gaze direction, blink rate, head pose, and drowsiness.
+**ATTENOVA** is a comprehensive student attention monitoring system that uses computer vision and AI to track student engagement in real-time during live classes. Teachers get a rich analytics dashboard while students simply join with a name and session code — their webcam feed is analyzed locally for attention score, emotion, gaze direction, blink rate, head pose, and drowsiness.
 
 The system is designed as a monorepo containing four applications: a **Control Hub** (landing page), a **Student Client** (capture & monitoring), a **Teacher Dashboard** (analytics & alerts), and a **REST + WebSocket API** that ties everything together.
 
@@ -42,7 +42,7 @@ The system is designed as a monorepo containing four applications: a **Control H
 The central entry point with live system stats, role-based navigation for Teachers, Students, and Admins, and a modern dark-themed UI.
 
 <p align="center">
-  <img src="docs/screenshots/landing-page.png" alt="ClassPulse Landing Page" width="100%"/>
+  <img src="docs/screenshots/landing-page.png" alt="ATTENOVA Landing Page" width="100%"/>
 </p>
 
 ---
@@ -84,8 +84,8 @@ A clean, minimal interface for students to join a live class session by entering
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/alphaZytx/Student-Attention-Monitoring-System.git
-cd Student-Attention-Monitoring-System
+git clone https://github.com/sujitksk007-beep/ATTENOVA.git
+cd ATTENOVA
 
 # 2. Install dependencies
 npm run setup               # Installs API dependencies
@@ -111,7 +111,7 @@ npm run dev                 # API + Socket server on http://localhost:3000
 ### Directory Structure
 
 ```
-Student-Attention-Monitoring-System/
+ATTENOVA/
 ├── apps/
 │   ├── api/          → Node/Express real-time + REST API (SQLite)
 │   ├── student/      → Lightweight webcam capture client
@@ -195,9 +195,12 @@ Student-Attention-Monitoring-System/
 
 ---
 
-## License
+## License & Attribution
 
-This project is open source and available for educational and research purposes.
+Licensed under the **Apache License, Version 2.0** (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
+
+- **ATTENOVA** modifications and maintenance by **Sujit** (`sujitksk007-beep`).
+- Based on the open-source upstream project [Student-Attention-Monitoring-System](https://github.com/alphaZytx/Student-Attention-Monitoring-System) by Alok Chandra, licensed under Apache-2.0.
 
 ---
 

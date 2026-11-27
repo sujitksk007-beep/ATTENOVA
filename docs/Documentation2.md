@@ -1,4 +1,4 @@
-# Student Attention Monitoring System — Detailed Explanation (Part 2 of 3)
+# ATTENOVA — Student Attention Monitoring System (Part 2 of 3)
 
 ## Student Client: Computer Vision Pipeline, Data Collection & Socket Communication
 

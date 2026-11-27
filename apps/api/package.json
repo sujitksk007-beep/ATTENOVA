@@ -1,7 +1,7 @@
 {
-  "name": "@classpulse/api",
+  "name": "@attenova/api",
   "version": "0.2.0",
-  "description": "Backend server for Student Attention Monitoring System",
+  "description": "ATTENOVA backend server for Student Attention Monitoring System",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
